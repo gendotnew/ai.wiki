@@ -24,11 +24,11 @@ Make an individual pull request for each suggestion.
 Use the existing format in the JSON file
 ```
 {
-		"title": "Commander",
-		"category": "command-line",
-		"description": "Compose beautiful command line interfaces in Swift.",
-		"homepage": "https://github.com/kylef/Commander",
-		"tags": ["linux"]
+	"title": "Commander",
+	"category": "command-line",
+	"description": "Compose beautiful command line interfaces in Swift.",
+	"homepage": "https://github.com/kylef/Commander",
+	"tags": ["linux"]
 }
 ```
 - New nodes, or improvements to the existing categorization are welcome (open an issue).
