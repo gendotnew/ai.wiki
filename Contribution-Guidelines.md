@@ -43,7 +43,7 @@ Use the existing format in the JSON file
 - **Project Name**: Ultimate Functional programming book
 - **Project URL**: https://github.com/eonist/iosbook
 - **Project Description**: Free Swift functional programming book
-- **Why it should be added to `awesome-swift`**: Programming functional is so cool ✌️
+- **Why it should be added to `knowledge.map`**: Programming functional is so cool ✌️
 - [x] At least 15 stars (GitHub project)
 - [x] OpenSource license `MIT`
 - [x] You have inserted the JSON item in the correct place **contents.json** 
