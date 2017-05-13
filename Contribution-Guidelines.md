@@ -1,3 +1,5 @@
+👷🚧 **Disclaimer: This document is under development** 👷🚧
+
 Contribution Guidelines
 
 In order to add a resource to knowledge.map you need to fork it, then you can create a pull request.
