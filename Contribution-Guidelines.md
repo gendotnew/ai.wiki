@@ -22,6 +22,7 @@ When adding new items, please adhere to the following guidelines:
 Search previous suggestions before making a new one, as yours may be a duplicate.
 Make an individual pull request for each suggestion.
 Use the existing format in the JSON file
+```
 {
 		"title": "Commander",
 		"category": "command-line",
@@ -29,14 +30,14 @@ Use the existing format in the JSON file
 		"homepage": "https://github.com/kylef/Commander",
 		"tags": ["linux"]
 }
-New nodes, or improvements to the existing categorization are welcome (open an issue).
-Keep descriptions short and simple, but descriptive.
-Start the description with a capital and end with a full stop/period.
-The description usually should not include "written in Swift" or "in Swift" as everything on the list would have that.
-Check your spelling and grammar.
-The pull request should include a link to the package and why it should be included.
-Thank you for your suggestions!
-
+```
+- New nodes, or improvements to the existing categorization are welcome (open an issue).
+- Keep descriptions short and simple, but descriptive.
+- Start the description with a capital and end with a full stop/period.
+- The description usually should not include "written in Swift" or "in Swift" as everything on the list would have that.
+- Check your spelling and grammar.
+- The pull request should include a link to the package and why it should be included.
+- Thank you for your suggestions!
 
 ```
 - **Project Name**: Ultimate Functional programming book
