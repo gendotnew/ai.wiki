@@ -7,3 +7,21 @@ This way of knowledge indexing is the future as anyone has the ability what is b
 With this project, each node has value and is carefully put in place to make both contextual sense and sense in the value it brings to the topic under which it is under.
 
 It is very scary to have all the knowledge be controlled by some authority. With advanced in machine learning, knowledge is power has more and more value. This project attempts to liberate knowledge in a way that all parties can benefit no matter where from they are.
+
+The human curation part must be simple to edit by humans. A possible way to store tree data with many to many links could be achieved with multiple .json files that link each other:  
+
+```
+👷 WIP Data-Structure diagram: 🚧
+A.json {title:Politics}[
+    1 {title:Math, node:B.json}
+    2 {title:Computers, node:Q.json}
+    3 {title:Astronomy, node:X.json}
+]
+B.json {title:Math}[
+    1 {title:Algebra, node:R.json}
+    2 {title:Nature,node:C.json}
+        1. {title:Nano, node:C.json}
+        2. {title:Tech, node:J.json}
+    3 {title:Cosmos, node:Q.json}
+]
+```
