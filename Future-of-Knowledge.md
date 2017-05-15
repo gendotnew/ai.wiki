@@ -8,7 +8,7 @@ This way of knowledge indexing is the future as anyone has the ability to see wh
 
 With this project, each node has value and is carefully put in place to make both contextual sense and sense in the value it brings to the topic under which it is under.
 
-It is very scary to have all the knowledge be controlled by some authority. With advanced in machine learning, knowledge is power has more and more value. This project attempts to liberate knowledge in a way that all parties can benefit no matter where from they are.
+It is very scary to have all the knowledge be controlled by some authority. With advances in machine learning, knowledge is power has more and more value. This project attempts to liberate knowledge in a way that all parties can benefit no matter where from they are.
 
 ### Data-Structure diagram:
 
