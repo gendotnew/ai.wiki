@@ -1,6 +1,6 @@
 Welcome to the Knowledge Map wiki. 📚
 
-The main goal of this project is to expose as much of human knowledge in a visual and structured way as possible to accelerate learning. 
+The main goal of this project is to expose as much of human knowledge in a visual and structured way as possible to accelerate learning. 🚀
 
 You can think of it as a layered mind map or graph of nodes connected with each other with arrows. Each node is a link that leads to a place. This place can be another mind map of nodes or some place on the internet. Where the node leads on the internet is indicated with an appropriate emoji. Each node can have a note that can give some description over what the node means or leads to or what knowledge is required to effectively study what is inside of it.
 
