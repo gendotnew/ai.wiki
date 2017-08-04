@@ -1,1 +1,1 @@
-© [Learn Anything](https://learn-anything.xyz/)
+[Learn Anything](https://learn-anything.xyz/)
