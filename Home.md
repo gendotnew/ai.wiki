@@ -1,6 +1,6 @@
 ## Welcome to Learn Anything wiki. 👋
 
-You can start by reading [what Learn Anything is and what problems it is trying to solve](https://github.com/nikitavoloboev/learn-anything/wiki/Future-of-learning-🔭).
+You can start by reading [what Learn Anything is and what problems it is trying to solve](https://github.com/nikitavoloboev/learn-anything/wiki/Future-of-learning-%F0%9F%94%AD).
 
 
 In the sidebar, you will also find a list of wiki articles that go over how you can [best contribute or help make this project evolve](https://github.com/nikitavoloboev/learn-anything/wiki/Contributing-👬). As well as our [official roadmap](https://github.com/nikitavoloboev/learn-anything/wiki/Roadmap-🛣%EF%B8%8F) with challenges we are trying to solve.
