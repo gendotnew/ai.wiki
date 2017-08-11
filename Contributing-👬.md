@@ -1,7 +1,7 @@
 
 We are happy to hear that so many people find value in our search and want to contribute to make it better. Thank you. 💙
 
-There are many ways in which you can help. But before you do, it is best to read [why we created this search engine and what problems we are trying to solve](https://learn-anything.github.io/future/2017/05/27/future-of-learning.html). You can also join [our Slack group](https://knowledge-map.slack.com/shared_invite/MTgxNTYzMjIzNjM5LTE0OTQzMzA4MDAtYzY1YWY0ZDc0NQ) as that is where all communication regarding this project takes place.
+There are many ways in which you can help. But before you do, it is best to read [why we created this search engine and what problems we are trying to solve](https://github.com/nikitavoloboev/learn-anything/wiki/Future-of-learning-%F0%9F%94%AD). You can also join [our Slack group](https://knowledge-map.slack.com/shared_invite/MTgxNTYzMjIzNjM5LTE0OTQzMzA4MDAtYzY1YWY0ZDc0NQ) as that is where all communication regarding this project takes place.
 
 ## 1. You can Improve the available mind maps 🗺
 
@@ -21,9 +21,9 @@ You can also of course just say what resources and links you wish were added in 
 
 We are trying to make our user’s experience of exploring and finding information in these mind maps as easy and fun as possible.
 
-We have a [Roadmap](https://learn-anything.github.io/2017/06/15/roadmap.html) that states our focus and what goals and tasks we are focusing on right now. 
+We have a [Roadmap](https://github.com/nikitavoloboev/learn-anything/wiki/Roadmap-%F0%9F%9B%A3%EF%B8%8F) that states our focus and what goals and tasks we are focusing on right now. 
 
-To meaningfully contribute to this search engine, it is best to familiarise yourself with [Javascript](https://learn-anything.xyz/programming/programming_languages/javascript), [React.js](https://learn-anything.xyz/web_development/javascript_libraries/react) and [Redux](https://learn-anything.xyz/web_development/javascript_libraries/redux).
+To meaningfully contribute to this search engine, it is best to familiarise yourself with [Javascript](https://learn-anything.xyz/programming/programming-languages/javascript), [React.js](https://learn-anything.xyz/web-development/javascript-libraries/react) and [Redux](https://learn-anything.xyz/web-development/javascript-libraries/redux).
 
 There is a [list of issues](https://github.com/learn-anything/search-engine/issues) open that you can take a look at. Find what you think is interesting and either say in our [Slack group](https://knowledge-map.slack.com/shared_invite/MTgxNTYzMjIzNjM5LTE0OTQzMzA4MDAtYzY1YWY0ZDc0NQ) that you want to work on ths issue or say it in the issue itself and we can help you with any questions you have.
 
@@ -38,7 +38,6 @@ npm run
 And make your changes. 🎊
 
 Thank you again for wanting to help out with our vision of liberating knowledge and accelerating learning in this unique way. This can only become great with the help of community.
-
 
 
 
