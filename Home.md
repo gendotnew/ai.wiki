@@ -6,6 +6,10 @@ In the sidebar, you will also find a list of wiki articles that go over how you 
 
 There is also a [white paper](https://github.com/learn-anything/maps/wiki/White-Paper-📄) that we wrote that tries to go over the project and its goals as well as plans for the future.
 
-And finally you can also take a look at [our blog](https://learn-anything.netlify.com) that goes over many technical and not technical challenges we had to overcome.
+And finally you can also take a look at [our blog](dev.learn-anything.xyz) that goes over many technical and not technical challenges we had to overcome.
+
+As the website is fully Open Source, you can help with the development of it [here](https://github.com/learn-anything/learn-anything) and by joining our [Slack channel](https://knowledge-map.slack.com/shared_invite/MTgxNTYzMjIzNjM5LTE0OTQzMzA4MDAtYzY1YWY0ZDc0NQ). 
+
+[Here](dev.learn-anything.xyz) you can find our unstable, development version with all our latest workings we have made.
 
 If you found a mistake or you think something is explained poorly, feel free to edit the wiki. Thank you. 
