@@ -10,6 +10,8 @@ And finally you can also take a look at [our blog](dev.learn-anything.xyz) that 
 
 As the website is fully Open Source, you can help with the development of it [here](https://github.com/learn-anything/learn-anything) and by joining our [Slack channel](https://knowledge-map.slack.com/shared_invite/MTgxNTYzMjIzNjM5LTE0OTQzMzA4MDAtYzY1YWY0ZDc0NQ). 
 
-[Here](dev.learn-anything.xyz) you can find our unstable, development version with all our latest workings we have made.
+[Here](dev.learn-anything.xyz) you can find our unstable, development version of the website with all our latest workings we have made.
 
-If you found a mistake or you think something is explained poorly, feel free to edit the wiki. Thank you. 
+If you found a mistake or you think something is explained poorly, feel free to edit the wiki. 
+
+Thank you. 
