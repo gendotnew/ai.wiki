@@ -1,4 +1,4 @@
-## Welcome to Learn Anything wiki. 👋
+# Welcome to Learn Anything wiki. 👋
 
 You can start by reading [what Learn Anything is and what problems it is trying to solve](https://github.com/nikitavoloboev/learn-anything/wiki/Future-of-learning-%F0%9F%94%AD).
 
@@ -8,9 +8,9 @@ There is also a [white paper](https://github.com/learn-anything/maps/wiki/White-
 
 And finally you can also take a look at [our blog](http://blog.learn-anything.xyz/) that goes over many technical and not technical challenges we had to overcome.
 
-As the website is fully Open Source, you can help with the development of it [here](https://github.com/learn-anything/learn-anything) and by joining our [Slack channel](https://knowledge-map.slack.com/shared_invite/MTgxNTYzMjIzNjM5LTE0OTQzMzA4MDAtYzY1YWY0ZDc0NQ). 
+As the website is fully Open Source, you can help with the development of it [here](https://github.com/learn-anything/learn-anything) and you can join our [active Slack channel](https://knowledge-map.slack.com/shared_invite/MTgxNTYzMjIzNjM5LTE0OTQzMzA4MDAtYzY1YWY0ZDc0NQ) where you can ask any questions you have about the project.
 
-[Here](http://dev.learn-anything.xyz/) you can find our unstable, development version of the website with all our latest workings we have made.
+[Here](http://dev.learn-anything.xyz/) you can find our unstable, development version of the website with all our latest workings we have made that we hope to release soon to the public.
 
 If you found a mistake or you think something is explained poorly, feel free to edit the wiki. 
 
