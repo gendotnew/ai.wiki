@@ -6,7 +6,7 @@ We are trying to create an open source search engine that searches through an op
 
 # 1. Introduction
 
-There is a lot of material that is mentioned within the [wiki of the project](https://github.com/nikitavoloboev/learn-anything/wiki) such as what is [the purpose of the project](https://github.com/nikitavoloboev/learn-anything/wiki/Future-of-learning-%F0%9F%94%AD), [how one can contribute to it](https://github.com/nikitavoloboev/learn-anything/wiki/Contributing-%F0%9F%91%AC) and [our ambitious roadmap of challenges that we need to solve](https://github.com/nikitavoloboev/learn-anything/wiki/Roadmap-%F0%9F%9B%A3%EF%B8%8F) to get us closer to the vision we have of visualising all of world's knowledge in a meaningful way.
+There is a lot of material that is mentioned within the [wiki of the project](https://github.com/nikitavoloboev/learn-anything/wiki).
 
 In essence, the problem that this project is trying to solve is educating people in the most efficient and fast way possible by providing the most effective study plans for learning any topic on Earth. Since the Search Engine searches through a huge selection of connected Interactive Mind Maps with links, the user can either search for whatever topic he or she wants to learn or they can simply explore the knowledge graph we provide and stumble on some new topic and start learning that.
 
