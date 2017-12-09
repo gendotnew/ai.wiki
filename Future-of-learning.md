@@ -17,4 +17,4 @@ And in this spirit of open source and open knowledge we can effectively visualis
 
 If you want to know more about the reasons why this search engine exists, you can read [this article](https://medium.com/@NikitaVoloboev/the-invisible-mountains-bd50a31bc64e) which goes into a bit more detail into problems we are solving.
 
-If you want to help us on this journey. You can join our ever growing community of learners on [Slack](https://knowledge-map.slack.com/shared_invite/MTgxNTYzMjIzNjM5LTE0OTQzMzA4MDAtYzY1YWY0ZDc0NQ) and either help with expanding and improving the mind maps or give a hand in creating the first of its kind, [visual search engine](https://github.com/learn-anything/search-engine). 💙
+If you want to help us on this journey. You can join our ever growing community of learners on [Slack](https://join.slack.com/t/learnanythingxyz/shared_invite/enQtMjg1MTcxMjA4NDg2LWU0YjgxZTZmZGY5MTRlMWI3ZWJjYzNhYTg4MmE1OTRjNTQ2MjUwYWI3ZGZlZjg1MDA0OTc3ZDY3ZmMzZDc4N2I) and either help with expanding and improving the mind maps or give a hand in creating the first of its kind, [visual search engine](https://github.com/learn-anything/learn-anything). 💙
