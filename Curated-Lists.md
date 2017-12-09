@@ -5,7 +5,7 @@
 - [Blogs ](https://github.com/learn-anything/blogs)
 - [Humans](https://github.com/learn-anything/humans)
 - [Quotes](https://github.com/learn-anything/quotes)
-- [Podcasts️](https://github.com/learn-anything/podcasts)
+- [Podcasts](https://github.com/learn-anything/podcasts)
 - [Newsletters](https://github.com/learn-anything/newsletters)
 - [Images](https://github.com/learn-anything/images)
 - [Talks](https://github.com/learn-anything/talks)
