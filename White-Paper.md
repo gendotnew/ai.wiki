@@ -18,7 +18,7 @@ There is a lot of valuable content that is hidden to many people because users m
 
 With out website, our primary focus is on exploring the content rather than simply searching for it. We provide suggestions for interesting topics one can learn about and we connect each topic with other topics so even a kid can navigate the website and learn new and interesting things by simply clicking through the website and exploring.
 
-# Monetising
+# 3. Monetising
 Currently the website is ran by people donating to the website on [Patreon](patreon.com/learnanything).
 
 However in the future, we want to explore more direct ways in which we can monetise using the search engine by providing premium features that can be unlocked with a payment.
