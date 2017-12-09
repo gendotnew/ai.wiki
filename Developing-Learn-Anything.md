@@ -24,6 +24,7 @@ Learn Anything with the commands below.
     git clone https://github.com/learn-anything/learn-anything
     cd learn-anything
     git checkout dev
+    npm install
     npm run setup
     npm start
 
