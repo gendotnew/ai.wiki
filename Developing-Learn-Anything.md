@@ -1,4 +1,4 @@
-### Getting Started
+## Getting Started
 These instructions will allow you to set up your own instance of Learn Anything
 to develop with.
 
