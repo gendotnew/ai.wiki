@@ -1,18 +1,24 @@
+## Learning
 - [Books](https://github.com/learn-anything/books)
 - [Courses](https://github.com/learn-anything/courses)
 - [Research Papers](https://github.com/learn-anything/research-papers)
-- [Alfred Workflows](https://github.com/learn-anything/alfred-workflows)
-- [Blogs ](https://github.com/learn-anything/blogs)
-- [Humans](https://github.com/learn-anything/humans)
-- [Quotes](https://github.com/learn-anything/quotes)
+- [Blogs](https://github.com/learn-anything/blogs)
 - [Podcasts](https://github.com/learn-anything/podcasts)
 - [Newsletters](https://github.com/learn-anything/newsletters)
-- [Images](https://github.com/learn-anything/images)
 - [Talks](https://github.com/learn-anything/talks)
+
+## Tools
+- [Alfred Workflows](https://github.com/learn-anything/alfred-workflows)
 - [Command Line Tools](https://github.com/learn-anything/command-line-tools)
+- [Safari Extensions](https://github.com/learn-anything/safari-extensions)
+- [Chrome Extensions](https://github.com/learn-anything/chrome-extensions)
+
+## Interesting
+- [Humans](https://github.com/learn-anything/humans)
+- [Quotes](https://github.com/learn-anything/quotes)
+- [Images](https://github.com/learn-anything/images)
 - [macOS apps](https://github.com/learn-anything/macos-apps)
 - [iOS apps](https://github.com/learn-anything/ios-apps)
-- [Safari Extensions](https://github.com/learn-anything/safari-extensions)
 - [TV series](https://github.com/learn-anything/tv-series)
 - [Documentaries](https://github.com/learn-anything/documentaries)
 - [Movies](https://github.com/learn-anything/movies)
@@ -20,4 +26,3 @@
 - [Youtube](https://github.com/learn-anything/youtube)
 - [Quora](https://github.com/learn-anything/quora)
 - [Computer games](https://github.com/learn-anything/computer-games)
-- [Chrome Extensions](https://github.com/learn-anything/chrome-extensions)
