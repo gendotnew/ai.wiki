@@ -14,7 +14,7 @@ We have also released a [video tour of the website](https://www.youtube.com/watc
 # 2. Contribution Process
 Contribution and making the experience of adding and changing the content as well as having the user feel in control over what he sees and experiences is at the core of our website. Unlike when using Google, users have control over what kind of information can be presented and while Google's algorithms are tuned to show mostly the 'popular' content, Learn Anything can show any kind of content, whether it is some comment on Reddit that contains valuable information or perhaps some blog post by some unknown person on the internet that also contains very valuable information that was never surfaced on Google due to the person's blog not being optimised for SEO.
 
-There is a lot of valuable content that is hidden to many people because users most often only care about what shows on the first page of their Google search query. As well as the fact that most users are simply not exposed to the kind of knowledge that exists out there due to never being exposed to it.
+There is a lot of valuable content that is hidden to many people because users most often only care about what shows on the first page of their Google search query. As well as the fact that most users are simply not exposed to the kind of knowledge that exists out there.
 
 With Learn Anything, our primary focus is on exploring the content rather than simply searching for it. We provide suggestions for interesting topics one can learn about and we connect each topic with other topics so even a kid can navigate the website and learn new and interesting things by simply clicking through the website and exploring.
 
