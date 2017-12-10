@@ -28,11 +28,14 @@ There is of course many more features that can be added in regards to personalis
 # 3. Supporting the project
 Currently the website is supported by kind people donating to the website on [Patreon](https://www.patreon.com/learnanything).
 
+We wish that we could run the entire project from donations alone. We do not want to include any advertisements or sponsored content inside the website as that would defeat our vision of creating the most efficient paths for learning as sponsored content does not necessarily mean the best. 
+
+Currently the donations are not enough to cover the expenses needed to run the project, let alone cover the time it takes to create the features needed to make the website and this project the best it can be.
+
 # Conclusion
 All together, we believe it will bring a huge shift to how education will be conducted in the future. We can already observe that most education that happens in the world is moving online at an incredible pace. No longer do you need to attend a university to get high quality information and knowledge on topics ranging from programming and machine learning to history, art and science. Every piece of knowledge is being shared on the internet and Google provides a wonderful tool to query all this knowledge however it falls short in its ability to explore this mass number of links and information.
 
 We hope to create an open ecosystem for learning anything in the most efficient way so that no one gets left behind in the age of Artificial Intelligence and has the necessary skills and knowledge to do meaningful work and push our sum of human knowledge forward. This can only be done through collaboration and sharing thus everything related to the project is Open Source which means anyone can edit the content and the functionality in the way he or she sees is right. 
-
 
 
 
