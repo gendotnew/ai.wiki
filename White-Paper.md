@@ -23,14 +23,15 @@ Everyone likes to learn differently. Some prefer video lectures whilst some pref
 
 Since there maybe hundreds of resources available for learning a certain topic like is the case with [machine learning](https://learn-anything.xyz/machine-learning), users should be able to filter out the content they want to see like only seeing relevant courses or only seeing interactive visualisations relevant to the topic. This is also known as `adaptive learning` and if it is implemented well, it can guide learners to the module (resource) that is best suited for them based on the learning profile that is created.
 
+There is of course many more features that can be added in regards to personalising the user experience and since the Website is Open Source, we hope that people will be creative with what features they want to add and will even submit the features they wish were implemented themselves. Or they can simply contribute to the discussion of what features they wish to see on the website.
 
-In addition to the features of asking help from experts, we will also provide free tier features that all can use. These features will include personalising the search and learning experience by giving the ability to favourite maps from the knowledge graph as well as the ability to mark maps as learned or create notes related to some topic that the person may be learning. There is of course many more features that can be added in regards to personalising the user experience and since the Website is Open Source, we hope that people will be creative with what features they want to add and will even submit the features they wish were implemented themselves. Or they can simply contribute to the discussion of what features they wish to see on the website.
+# 3. Supporting the project
+Currently the website is supported by kind people donating to the website on [Patreon](https://www.patreon.com/learnanything).
 
 # Conclusion
 All together, we believe it will bring a huge shift to how education will be conducted in the future. We can already observe that most education that happens in the world is moving online at an incredible pace. No longer do you need to attend a university to get high quality information and knowledge on topics ranging from programming and machine learning to history, art and science. Every piece of knowledge is being shared on the internet and Google provides a wonderful tool to query all this knowledge however it falls short in its ability to explore this mass number of links and information.
 
 We hope to create an open ecosystem for learning anything in the most efficient way so that no one gets left behind in the age of Artificial Intelligence and has the necessary skills and knowledge to do meaningful work and push our sum of human knowledge forward. This can only be done through collaboration and sharing thus everything related to the project is Open Source which means anyone can edit the content and the functionality in the way he or she sees is right. 
-
 
 
 
