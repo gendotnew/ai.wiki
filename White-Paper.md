@@ -18,18 +18,11 @@ There is a lot of valuable content that is hidden to many people because users m
 
 With Learn Anything, our primary focus is on exploring the content rather than simply searching for it. We provide suggestions for interesting topics one can learn about and we connect each topic with other topics so even a kid can navigate the website and learn new and interesting things by simply clicking through the website and exploring.
 
-# 3. Monetising
-Currently the website is ran by people donating to the website on [Patreon](https://www.patreon.com/learnanything).
+# 3. Personalised learning
+Everyone likes to learn differently. Some prefer video lectures whilst some prefer reading articles or playing and experimenting with visualisations. We want to make everyone find the resources they will most likely find useful and helpful in learning the topic. This can be achieved by creating features that `learn` the user's likes and preferences of kinds of resources they find most useful. 
 
-However in the future, we want to explore more direct ways in which we can monetise using the website by providing premium features that can be unlocked with a payment.
+Since there maybe hundreds of resources available for learning a certain topic like is the case with [machine learning](https://learn-anything.xyz/machine-learning), users should be able to filter out the content they want to see like only seeing relevant courses or only seeing interactive visualisations relevant to the topic. This is also known as `adaptive learning` and if it is implemented well, it can guide learners to the module (resource) that is best suited for them based on the learning profile that is created.
 
-One of such features is creating the ability to ask direct help from experts. These experts are people who specialise in certain domain that one can get help from. For example a person may be learning about cryptocurrencies and he is studying and learning the links offered by our website but he has certain questions about implementing this knowledge in the context of his business or idea or perhaps the person needs help in implementing a certain idea that is related to the topic. These experts can give direct feedback and offer direct help to these users. 
-
-This both creates a lot of value for the users using the website but it also creates a new revenue stream for people who are specialised in certain fields that want to help out other people in a more direct way. 
-
-The users can of course ask the questions they have on various other forums such as Stack Exchange for free but the response may not be immediate and it is a lot harder to ask related and direct questions in such setting. Another issue is that some users may want to ask their questions privately and not have their question and the answer to their question be exposed in a public setting. 
-
-We think there is a lot of value in such a service for people especially combined with the vast knowledge graph that Learn Anything will build.
 
 In addition to the features of asking help from experts, we will also provide free tier features that all can use. These features will include personalising the search and learning experience by giving the ability to favourite maps from the knowledge graph as well as the ability to mark maps as learned or create notes related to some topic that the person may be learning. There is of course many more features that can be added in regards to personalising the user experience and since the Website is Open Source, we hope that people will be creative with what features they want to add and will even submit the features they wish were implemented themselves. Or they can simply contribute to the discussion of what features they wish to see on the website.
 
@@ -37,7 +30,6 @@ In addition to the features of asking help from experts, we will also provide fr
 All together, we believe it will bring a huge shift to how education will be conducted in the future. We can already observe that most education that happens in the world is moving online at an incredible pace. No longer do you need to attend a university to get high quality information and knowledge on topics ranging from programming and machine learning to history, art and science. Every piece of knowledge is being shared on the internet and Google provides a wonderful tool to query all this knowledge however it falls short in its ability to explore this mass number of links and information.
 
 We hope to create an open ecosystem for learning anything in the most efficient way so that no one gets left behind in the age of Artificial Intelligence and has the necessary skills and knowledge to do meaningful work and push our sum of human knowledge forward. This can only be done through collaboration and sharing thus everything related to the project is Open Source which means anyone can edit the content and the functionality in the way he or she sees is right. 
-
 
 
 
