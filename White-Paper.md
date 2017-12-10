@@ -21,11 +21,11 @@ With out website, our primary focus is on exploring the content rather than simp
 # 3. Monetising
 Currently the website is ran by people donating to the website on [Patreon](patreon.com/learnanything).
 
-However in the future, we want to explore more direct ways in which we can monetise using the search engine by providing premium features that can be unlocked with a payment.
+However in the future, we want to explore more direct ways in which we can monetise using the website by providing premium features that can be unlocked with a payment.
 
 One of such features is creating the ability to ask direct help from experts. These experts are people who specialise in certain domain that one can get help from. For example a person may be learning about cryptocurrencies and he is studying and learning the links offered by our website but he has certain questions about implementing this knowledge in the context of his business or idea or perhaps the person needs help in implementing a certain idea that is related to the topic. These experts can give direct feedback and offer direct help to these users. 
 
-This both creates a lot of value for the users using our Search Engine but it also creates a new revenue stream for people who are specialised in certain fields that want to help out other people in a more direct way. 
+This both creates a lot of value for the users using the website but it also creates a new revenue stream for people who are specialised in certain fields that want to help out other people in a more direct way. 
 
 The users can of course ask the questions they have on various other forums such as Stack Exchange for free but the response may not be immediate and it is a lot harder to ask related and direct questions in such setting. Another issue is that some users may want to ask their questions privately and not have their question and the answer to their question be exposed in a public setting. 
 
