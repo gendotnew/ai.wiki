@@ -2,7 +2,7 @@
 
 ### Abstract. 
 
-We are trying to create an [Open Source Website](https://learn-anything.xyz/) that searches through an open database of Interactive Maps focused on learning in a linear way. It leverages all of world’s knowledge in a unique way. It takes the Wikipedia model of curating knowledge but applies it to curating links in a meaningful and visual way. The entire project is [Open Source](https://github.com/learn-anything/learn-anything), both the [website](https://learn-anything.xyz/) and the curated by the community interactive mind maps that this website searches over.
+We are trying to create an [Open Source Website](https://learn-anything.xyz/) that searches through an open database of Interactive Maps focused on learning in a linear way. It leverages all of world’s knowledge in a unique way. It takes the Wikipedia model of curating knowledge but applies it to curating links in a meaningful and visual way. The entire project is [Open Source](https://github.com/learn-anything/learn-anything), both the [website](https://learn-anything.xyz/) and the curated by the community interactive maps that this website searches over.
 
 # 1. Introduction
 In essence, the problem that this project is trying to solve is educating people in the most efficient and fast way possible by providing the most effective study plans for learning any topic on Earth. Since the website searches through a huge selection of connected Interactive Maps with links, the user can either search for whatever topic he or she wants to learn or they can simply explore the knowledge graph we provide and stumble on some new topic and start learning that.
