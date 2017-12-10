@@ -2,7 +2,7 @@
 
 ### Abstract. 
 
-We are trying to create an Open Source Website that searches through an open database of Interactive Maps focused on learning in a linear way. It leverages all of world’s knowledge in a unique way. It takes the Wikipedia model of curating knowledge but applies it to curating links in a meaningful and visual way. The entire project is Open Source, both the website and the curated by the community interactive mind maps that this website searches over.
+We are trying to create an [Open Source Website](https://learn-anything.xyz/) that searches through an open database of Interactive Maps focused on learning in a linear way. It leverages all of world’s knowledge in a unique way. It takes the Wikipedia model of curating knowledge but applies it to curating links in a meaningful and visual way. The entire project is Open Source, both the website and the curated by the community interactive mind maps that this website searches over.
 
 # 1. Introduction
 In essence, the problem that this project is trying to solve is educating people in the most efficient and fast way possible by providing the most effective study plans for learning any topic on Earth. Since the website searches through a huge selection of connected Interactive Maps with links, the user can either search for whatever topic he or she wants to learn or they can simply explore the knowledge graph we provide and stumble on some new topic and start learning that.
@@ -37,7 +37,6 @@ In addition to the features of asking help from experts, we will also provide fr
 All together, we believe it will bring a huge shift to how education will be conducted in the future. We can already observe that most education that happens is in the world is moving online at an incredible pace. No longer do you need to attend a university to get high quality information and knowledge on topics ranging from programming and machine learning to history, art and science. Every piece of knowledge is being shared on the internet and Google provides a wonderful tool to query all this knowledge however it falls short in its ability to explore this mass number of links and information.
 
 We hope to create an open ecosystem for learning anything in the most efficient way so that no one gets left behind in the age of Artificial Intelligence and has the necessary skills and knowledge to do meaningful work and push our sum of human knowledge forward. This can only be done through collaboration and sharing thus everything related to the project is Open Source which means anyone can edit the content and the functionality in the way he or she sees is right. 
-
 
 
 
