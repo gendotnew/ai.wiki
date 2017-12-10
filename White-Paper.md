@@ -16,7 +16,7 @@ Contribution and making the experience of adding and changing the content as wel
 
 There is a lot of valuable content that is hidden to many people because users most often only care about what shows on the first page of their Google search query. As well as the fact that most users are simply not exposed to the kind of knowledge that exists out there due to never being exposed to it.
 
-With out website, our primary focus is on exploring the content rather than simply searching for it. We provide suggestions for interesting topics one can learn about and we connect each topic with other topics so even a kid can navigate the website and learn new and interesting things by simply clicking through the website and exploring.
+With Learn Anything, our primary focus is on exploring the content rather than simply searching for it. We provide suggestions for interesting topics one can learn about and we connect each topic with other topics so even a kid can navigate the website and learn new and interesting things by simply clicking through the website and exploring.
 
 # 3. Monetising
 Currently the website is ran by people donating to the website on [Patreon](patreon.com/learnanything).
