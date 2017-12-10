@@ -19,7 +19,7 @@ There is a lot of valuable content that is hidden to many people because users m
 With Learn Anything, our primary focus is on exploring the content rather than simply searching for it. We provide suggestions for interesting topics one can learn about and we connect each topic with other topics so even a kid can navigate the website and learn new and interesting things by simply clicking through the website and exploring.
 
 # 3. Monetising
-Currently the website is ran by people donating to the website on [Patreon](patreon.com/learnanything).
+Currently the website is ran by people donating to the website on [Patreon](https://www.patreon.com/learnanything).
 
 However in the future, we want to explore more direct ways in which we can monetise using the website by providing premium features that can be unlocked with a payment.
 
@@ -37,7 +37,6 @@ In addition to the features of asking help from experts, we will also provide fr
 All together, we believe it will bring a huge shift to how education will be conducted in the future. We can already observe that most education that happens in the world is moving online at an incredible pace. No longer do you need to attend a university to get high quality information and knowledge on topics ranging from programming and machine learning to history, art and science. Every piece of knowledge is being shared on the internet and Google provides a wonderful tool to query all this knowledge however it falls short in its ability to explore this mass number of links and information.
 
 We hope to create an open ecosystem for learning anything in the most efficient way so that no one gets left behind in the age of Artificial Intelligence and has the necessary skills and knowledge to do meaningful work and push our sum of human knowledge forward. This can only be done through collaboration and sharing thus everything related to the project is Open Source which means anyone can edit the content and the functionality in the way he or she sees is right. 
-
 
 
 
