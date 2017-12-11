@@ -25,7 +25,7 @@ Since there maybe hundreds of resources available for learning a certain topic l
 
 There is of course many more features that can be added in regards to personalising the user experience and since the Website is Open Source, we hope that people will be creative with what features they want to add and will even submit the features they wish were implemented themselves. Or they can simply contribute to the discussion of what features they wish to see on the website.
 
-# 3. Supporting the project
+# 4. Supporting the project
 Currently the website is supported by kind people donating to the website on [Patreon](https://www.patreon.com/learnanything).
 
 We wish that we could run the entire project from donations alone. We do not want to include any advertisements or sponsored content inside the website as that would defeat our vision of creating the most efficient paths for learning as sponsored content does not necessarily mean the best. 
