@@ -1,5 +1,5 @@
 # Learn Anything White Paper
-> Translated kindly by Sun to [Chinese](https://zhuanlan.zhihu.com/p/31906443)
+> Translated kindly by Sun Ray to [Chinese](https://zhuanlan.zhihu.com/p/31906443)
 
 ### Abstract. 
 We are trying to create an [Open Source Website](https://learn-anything.xyz/) that searches through an open database of Interactive Maps focused on learning in a linear way. It leverages all of world’s knowledge in a unique way. It takes the Wikipedia model of curating knowledge but applies it to curating links in a meaningful and visual way. The entire project is [Open Source](https://github.com/learn-anything/learn-anything), both the [website](https://learn-anything.xyz/) and the curated by the community interactive maps that this website searches over.
