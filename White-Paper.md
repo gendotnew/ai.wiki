@@ -1,7 +1,7 @@
 # Learn Anything White Paper
+> Translated kindly by Sun in[Chinese](https://zhuanlan.zhihu.com/p/31906443)
 
 ### Abstract. 
-
 We are trying to create an [Open Source Website](https://learn-anything.xyz/) that searches through an open database of Interactive Maps focused on learning in a linear way. It leverages all of world’s knowledge in a unique way. It takes the Wikipedia model of curating knowledge but applies it to curating links in a meaningful and visual way. The entire project is [Open Source](https://github.com/learn-anything/learn-anything), both the [website](https://learn-anything.xyz/) and the curated by the community interactive maps that this website searches over.
 
 # 1. Introduction
@@ -25,12 +25,7 @@ Since there maybe hundreds of resources available for learning a certain topic l
 
 There is of course many more features that can be added in regards to personalising the user experience and since the Website is Open Source, we hope that people will be creative with what features they want to add and will even submit the features they wish were implemented themselves. Or they can simply contribute to the discussion of what features they wish to see on the website.
 
-# 4. Multilingual support
-We wish to support the website in all languages aside from English. There is a growing interest in the website from China and one person even translated this White Paper in Chinese which you can read [here](https://zhuanlan.zhihu.com/p/31906443).
-
-We hope to add support for more languages in the future where the primary language used will still be English. 
-
-# 5. Supporting the project
+# 4. Supporting the project
 Currently the website is supported by kind people donating to the website on [Patreon](https://www.patreon.com/learnanything).
 
 We wish that we could run the entire project from donations alone. We do not want to include any advertisements or sponsored content inside the website as that would defeat our vision of creating the most efficient paths for learning as sponsored content does not necessarily mean the best. 
@@ -41,5 +36,4 @@ Currently the donations are not enough to cover the expenses needed to run the p
 All together, we believe this will bring a huge shift to how education will be conducted in the future. We can already observe that most education that happens in the world is moving online at an incredible pace. No longer do you need to attend a university to get high quality information and knowledge on topics ranging from programming and machine learning to history, art and science. Every piece of knowledge is being shared on the internet and Google provides a wonderful tool to query all this knowledge however it falls short in its ability to explore this mass number of links and information.
 
 We hope to create an open ecosystem for learning anything in the most efficient way so that no one gets left behind in the age of Artificial Intelligence and has the necessary skills and knowledge to do meaningful work and push our sum of human knowledge forward. This can only be done through collaboration and sharing thus everything related to the project is Open Source which means anyone can edit the content and the functionality in the way he or she sees is right. 
-
 
