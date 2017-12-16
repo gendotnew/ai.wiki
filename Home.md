@@ -4,6 +4,10 @@ If you haven't yet done it, you can [explore the live website](https://learn-any
 
 You can also read our [white paper](https://github.com/learn-anything/learn-anything/wiki/White-Paper) we wrote that goes over the project and its mission in depth.
 
-And [here](https://github.com/learn-anything/learn-anything/wiki/Roadmap) you can find our Roadmap of things and features we want to add and improve in the coming time. Help of any kind is appreciated.
+We also share our experiences and lessons learned in building the project in [our blog](http://dev.learn-anything.xyz).
+
+And [here](https://github.com/learn-anything/learn-anything/wiki/Roadmap) you can find our Roadmap of things and features we want to add and improve in the coming time. 
+
+Help of any kind is appreciated.
 
 Thank you. 💜
