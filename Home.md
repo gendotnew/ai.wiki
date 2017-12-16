@@ -5,7 +5,7 @@ If you haven't yet done it, you can [explore the live website](https://learn-any
 ## Contents of the wiki
 - [Contributing](https://github.com/learn-anything/learn-anything/wiki/Contributing) - Different ways you can contribute to the project.
 - [Developing](https://github.com/learn-anything/learn-anything/wiki/Developing-Learn-Anything) - Setting up your own instance of the website to develop with.
-- [Curated Lists](https://github.com/learn-anything/learn-anything/wiki/Curated-Lists) - Different curated lists you can exlore and contribute to.
+- [Curated Lists](https://github.com/learn-anything/learn-anything/wiki/Curated-Lists) - Different curated lists you can explore and contribute to.
 - [White Paper](https://github.com/learn-anything/learn-anything/wiki/White-Paper) - Goes over the project and its mission in depth.
 - [API](https://github.com/learn-anything/learn-anything/wiki/API) - All the public API endpoints we provide.
 - [Blog](http://blog.learn-anything.xyz) - Sharing our experiences and lessons learned bulding this project.
