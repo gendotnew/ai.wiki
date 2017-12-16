@@ -8,7 +8,7 @@ If you haven't yet done it, you can [explore the live website](https://learn-any
 - [Curated Lists](https://github.com/learn-anything/learn-anything/wiki/Curated-Lists) - Different curated lists you can exlore and contribute to.
 - [White paper](https://github.com/learn-anything/learn-anything/wiki/White-Paper) - Goes over the project and its mission in depth.
 - [API](https://github.com/learn-anything/learn-anything/wiki/API) - All the public API endpoints we provide.
-- [Blog](http://dev.learn-anything.xyz) - Sharing our experiences and lessons learned bulding this project.
+- [Blog](http://blog.learn-anything.xyz) - Sharing our experiences and lessons learned bulding this project.
 - [Our Roadmap](https://github.com/learn-anything/learn-anything/wiki/Roadmap) - Things and features we want to add and improve in the coming time.
 
 Help of any kind is appreciated.
