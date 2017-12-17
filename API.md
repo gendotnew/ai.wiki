@@ -1,1 +1,0 @@
-Docs can be found at [docs.learn-anything.xyz](http://docs.learn-anything.xyz)
