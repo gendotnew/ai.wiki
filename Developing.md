@@ -13,8 +13,7 @@ DynamoDB is a database needed for managing and storing maps. On linux you can do
     java -Djava.library.path=./DynamoDBLocal_lib -jar DynamoDBLocal.jar -sharedDb
 
 
-Elasticsearch is needed for fetching maps and suggestions on the website. On
-Linux you can download and run it with the following commands.
+Elasticsearch is needed for fetching maps and suggestions on the website. You can download and run it with the following commands:
 
     wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.5.2.tar.gz
     tar -zxf elasticsearch-5.5.2.tar.gz
