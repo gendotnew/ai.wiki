@@ -1,8 +1,11 @@
+## API
+We have an API you can play and make cool integrations with, you can find the documentation for all available endpoints at [docs.learn-anything.xyz](http://docs.learn-anything.xyz)
+
 ## Getting Started
 These instructions will allow you to set up your own instance of Learn Anything
 to develop with.
 
-## Dependencies
+### Dependencies
 DynamoDB is a database needed for managing and storing maps. On linux you can download and run it with the following commands.
 
     wget https://s3-us-west-2.amazonaws.com/dynamodb-local/dynamodb_local_latest.zip
