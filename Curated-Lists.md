@@ -14,6 +14,7 @@
 - [Chrome Extensions](https://github.com/learn-anything/chrome-extensions)
 
 ## Interesting
+- [Websites](https://github.com/learn-anything/websites)
 - [Humans](https://github.com/learn-anything/humans)
 - [Quotes](https://github.com/learn-anything/quotes)
 - [Images](https://github.com/learn-anything/images)
