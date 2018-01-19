@@ -6,6 +6,7 @@
 - [Podcasts](https://github.com/learn-anything/podcasts)
 - [Newsletters](https://github.com/learn-anything/newsletters)
 - [Talks](https://github.com/learn-anything/talks)
+- [Programming languages](https://github.com/learn-anything/programming-languages)
 
 ## Tools
 - [Alfred Workflows](https://github.com/learn-anything/alfred-workflows)
