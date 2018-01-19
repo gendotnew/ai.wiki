@@ -29,6 +29,7 @@
 - [Computer games](https://github.com/learn-anything/computer-games)
 - [Mind maps](https://github.com/learn-anything/mindmaps)
 - [Reddit Multis](https://github.com/learn-anything/reddit-multi)
+- [Slack groups](https://github.com/learn-anything/slack-groups)
 
 ## More lists 
 - [Curated list of awesome lists](https://github.com/sindresorhus/awesome)
