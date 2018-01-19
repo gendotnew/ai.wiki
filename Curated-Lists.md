@@ -15,8 +15,8 @@
 - [Chrome Extensions](https://github.com/learn-anything/chrome-extensions)
 
 ## Social
-- [Spectrum communities](https://github.com/learn-anything/spectrum)
 - [Slack groups](https://github.com/learn-anything/slack-groups)
+- [Spectrum communities](https://github.com/learn-anything/spectrum)
 
 ## Interesting
 - [Websites](https://github.com/learn-anything/websites)
