@@ -29,3 +29,6 @@
 - [Computer games](https://github.com/learn-anything/computer-games)
 - [Mind maps](https://github.com/learn-anything/mindmaps)
 - [Reddit Multis](https://github.com/learn-anything/reddit-multi)
+
+## More lists 📝
+- [List of Awesome lists](https://github.com/sindresorhus/awesome)
