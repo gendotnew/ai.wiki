@@ -30,5 +30,5 @@
 - [Mind maps](https://github.com/learn-anything/mindmaps)
 - [Reddit Multis](https://github.com/learn-anything/reddit-multi)
 
-## More lists 📝
+## More lists 
 - [Curated list of awesome lists](https://github.com/sindresorhus/awesome)
