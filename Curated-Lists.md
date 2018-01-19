@@ -13,6 +13,7 @@
 - [Command Line Tools](https://github.com/learn-anything/command-line-tools)
 - [Safari Extensions](https://github.com/learn-anything/safari-extensions)
 - [Chrome Extensions](https://github.com/learn-anything/chrome-extensions)
+- [Firefox Extensions](https://github.com/learn-anything/firefox-extensions)
 
 ## Social
 - [Slack groups](https://github.com/learn-anything/slack-groups)
