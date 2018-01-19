@@ -13,6 +13,10 @@
 - [Safari Extensions](https://github.com/learn-anything/safari-extensions)
 - [Chrome Extensions](https://github.com/learn-anything/chrome-extensions)
 
+## Social
+- [Spectrum communities](https://github.com/learn-anything/spectrum)
+- [Slack groups](https://github.com/learn-anything/slack-groups)
+
 ## Interesting
 - [Websites](https://github.com/learn-anything/websites)
 - [Humans](https://github.com/learn-anything/humans)
@@ -29,7 +33,6 @@
 - [Computer games](https://github.com/learn-anything/computer-games)
 - [Mind maps](https://github.com/learn-anything/mindmaps)
 - [Reddit Multis](https://github.com/learn-anything/reddit-multi)
-- [Slack groups](https://github.com/learn-anything/slack-groups)
 
 ## More lists 
 - [Curated list of awesome lists](https://github.com/sindresorhus/awesome)
