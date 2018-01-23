@@ -32,7 +32,7 @@
 - [Reddit](https://github.com/learn-anything/reddit)
 - [Youtube](https://github.com/learn-anything/youtube)
 - [Quora](https://github.com/learn-anything/quora)
-- [Computer games](https://github.com/learn-anything/computer-games)
+- [Games](https://github.com/learn-anything/computer-games)
 - [Mind maps](https://github.com/learn-anything/mindmaps)
 - [Reddit Multis](https://github.com/learn-anything/reddit-multi)
 
