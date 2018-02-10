@@ -1,4 +1,5 @@
-# Learn Anything progress through time
+> Learn Anything progress through time
+
 ## 2018
 ### February
 - [Screencast going over the wireframe design that we made for new version](https://www.twitch.tv/videos/227357172)
