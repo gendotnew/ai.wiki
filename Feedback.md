@@ -1,4 +1,4 @@
-> Some feedback and comments we found to be of value when hearing what people think about LA.
+> Some feedback and comments we found to be of value when hearing what people think about Learn Anything.
 
 [Hacker News - Learn Anything White Paper](https://news.ycombinator.com/item?id=15891340)
 > I really like this initiative. As others have mentioned, there are similar efforts. One thing I'd like to see is an adaptive lesson plan based on a learners affinity. For example, let's say we have a calculus lesson plan. There could be several modules on limits. Once a learning profile is established it could be used to guide learners to the module best suited for them. There are many ideas about this, but I just wanted to mention something about adaptive learning, because I'm very keen on its applications.
