@@ -2,7 +2,7 @@
 
 If you haven't yet done it, you can [explore the live website](https://learn-anything.xyz/) and join our community on [Slack](https://join.slack.com/t/learnanythingxyz/shared_invite/enQtMjg1MTcxMjA4NDg2LWU0YjgxZTZmZGY5MTRlMWI3ZWJjYzNhYTg4MmE1OTRjNTQ2MjUwYWI3ZGZlZjg1MDA0OTc3ZDY3ZmMzZDc4N2I) and share your thoughts on what you liked or disliked about the experience.
 
-On the right, you will find different sections of the wiki. Please feel free to explore and see what you find interesting. We often abbreviate Learn Anything to `LA`. 
+On the right, you will find different sections of the wiki. Please feel free to explore and see what you find interesting. We often abbreviate `Learn Anything` to `LA`. 
 
 Here is a brief summary of highlights from the wiki:
 - [Contributing](https://github.com/learn-anything/learn-anything/wiki/Contributing) - Different ways you can contribute to the project.
