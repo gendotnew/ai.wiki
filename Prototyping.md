@@ -1,2 +1,2 @@
 ## Useful links
-- [Calming colour palette we can use](https://coolors.co/333333-73e2a7-def4c6-1b512d-b1cf5f)
+- [Calming colour palette we can use](https://coolors.co/33332f-73e280-def4c6-1b5120-b1cf45)
