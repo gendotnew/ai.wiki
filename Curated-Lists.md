@@ -1,4 +1,4 @@
-> List of curated lists on various topics.
+> List of interesting curated lists on various topics.
 
 ## Learning
 - [Books](https://github.com/learn-anything/books)
