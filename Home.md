@@ -1,6 +1,6 @@
 Welcome to [Learn Anything](https://learn-anything.xyz/) wiki.
 
-Learn Anything is an Open Source website and thus anyone can help and make it better than it is by simply using the website and sharing useful and interesting resources or by [helping with the development of the website itself](https://github.com/learn-anything/learn-anything/blob/dev/contributing.md#contributing-to-learn-anything).
+Since it is an Open Source website, anyone can help and make it better than it is by[contributing to the code](https://github.com/learn-anything/learn-anything/blob/dev/contributing.md#contributing-to-learn-anything) and adding new features. 
 
 If you haven't yet done it, you can [explore the live website](https://learn-anything.xyz/) and join our community on [Slack](https://join.slack.com/t/learnanythingxyz/shared_invite/enQtMjg1MTcxMjA4NDg2LWU0YjgxZTZmZGY5MTRlMWI3ZWJjYzNhYTg4MmE1OTRjNTQ2MjUwYWI3ZGZlZjg1MDA0OTc3ZDY3ZmMzZDc4N2I) and share your thoughts on what you liked or disliked about the experience.
 
