@@ -11,7 +11,7 @@ Here is a brief summary of highlights from the wiki:
 - [White Paper](https://github.com/learn-anything/learn-anything/wiki/White-Paper) - Goes over the project and its mission in depth.
 - [Our Roadmap](https://github.com/learn-anything/learn-anything/wiki/Roadmap) - Things and features we want to add and improve in the coming time.
 - [Change log](https://github.com/learn-anything/learn-anything/wiki/Prototyping) - All the changes made to LA throughout the time.
-- [Prototyping](https://github.com/learn-anything/learn-anything/wiki/Prototyping) - Working on and prototyping the new design of LA.
+- [Prototyping](https://github.com/learn-anything/learn-anything/wiki/Prototyping) - Prototyping the new design of LA.
 
 ## More links
 - [API](http://docs.learn-anything.xyz) - All the public API endpoints we provide.
