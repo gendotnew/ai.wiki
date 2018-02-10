@@ -1,4 +1,4 @@
-Here are some guidelines that we hope the community helping to make Learn Anything follows so the work benefits everyone and we can minimise any potential confusion.
+> Some guidelines that we hope the community helping to make Learn Anything follows so the work benefits everyone and we can minimise any potential confusion.
 
 ## Rules
 - Most of the communication regarding Learn Anything should be done in the open (either through our Slack channel or through GitHub issues)
