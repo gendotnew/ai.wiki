@@ -1,3 +1,5 @@
+> Things we hope to add in the coming future. Sorted by priority.
+
 ## 1. Fix the maps structure
 - The map structure should be normalised and be similar to all other maps.
 - It should also ideally have the freedom to show relations between concepts as in the case of Devops or programming languages maps.
