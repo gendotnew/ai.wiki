@@ -35,6 +35,7 @@
 - [Youtube](https://github.com/learn-anything/youtube)
 - [Quora](https://github.com/learn-anything/quora)
 - [Games](https://github.com/learn-anything/computer-games)
+- [Cheat sheets](https://github.com/learn-anything/cheat-sheets)
 - [Mind maps](https://github.com/learn-anything/mindmaps)
 - [Reddit Multis](https://github.com/learn-anything/reddit-multi)
 
