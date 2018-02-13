@@ -7,13 +7,13 @@ If you haven't yet done it, you can [explore the live website](https://learn-any
 On the right, you will find different sections of the wiki. Please feel free to explore and see what you find interesting. We often abbreviate `Learn Anything` to `LA`. 
 
 Here is a brief summary of highlights from the wiki:
-- [Curated Lists](https://github.com/learn-anything/learn-anything/wiki/Curated-Lists) - Different curated lists you can explore and contribute to.
 - [White Paper](https://github.com/learn-anything/learn-anything/wiki/White-Paper) - Goes over the project and its mission in depth.
 - [Our Roadmap](https://github.com/learn-anything/learn-anything/wiki/Roadmap) - Things and features we want to add and improve in the coming time.
 - [Change log](https://github.com/learn-anything/learn-anything/wiki/Prototyping) - All the changes made to LA throughout the time.
 - [Prototyping](https://github.com/learn-anything/learn-anything/wiki/Prototyping) - Prototyping the new design of LA.
 
 ## More links
+- [Curated Lists](https://github.com/learn-anything/curated-lists#curated-lists-) - Different curated lists you can explore and contribute to.
 - [API](http://docs.learn-anything.xyz) - All the public API endpoints we provide.
 - [Blog](https://medium.com/learn-anything) - Sharing our experiences and lessons learned bulding this project.
 
