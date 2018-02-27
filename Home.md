@@ -11,7 +11,7 @@ Here is a brief summary of highlights from the wiki:
 - [Prototyping](https://github.com/learn-anything/learn-anything/wiki/Prototyping) - Prototyping the new design of LA.
 
 ## More links
-- [Curated Lists](https://github.com/learn-anything/curated-lists#curated-lists) - Different curated lists you can explore and contribute to.
+- [Curated Lists](https://github.com/learn-anything/curated-lists#readme) - Different curated lists you can explore and contribute to.
 - [API](http://docs.learn-anything.xyz) - All the public API endpoints we provide.
 - [Blog](https://medium.com/learn-anything) - Sharing our experiences and lessons learned bulding this project.
 
