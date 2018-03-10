@@ -2,7 +2,7 @@ Welcome to [Learn Anything](https://learn-anything.xyz/) wiki.
 
 If you haven't yet done it, you can [explore the website](https://learn-anything.xyz). 
 
-We also have a [Gitter](https://gitter.im/learn-anything/Lobby) chat where you can share your thoughts on what you liked or disliked about the experience and ask questions.
+We also have a [Gitter](https://gitter.im/learn-anything/Lobby) chat where you can ask questions and help with development of the website.
 
 On the right, you will find different sections of the wiki. Please feel free to explore and see what you find interesting. We often abbreviate `Learn Anything` to `LA`. 
 
