@@ -1,5 +1,3 @@
-> Things we hope to add in the coming future. Sorted by priority. We are open to ideas!
-
 ## 1. Release new design for the website (Learn & Explore)
 - The website will be split into two modes. One where you explore different topics. And a mode where you learn the topic.
 
