@@ -1,0 +1,7 @@
+- Don't have ability to downvote resources. Or if user downvotes a resources, he/she should say why.
+- Save resources (as bookmarks).
+- Mark topics as learned or interested in. Do the same for resources.
+- Create customised paths for learning any topic that users can share with each other. A path to becoming a front end developer or backend developer are few examples.
+- Browser extension to collect resources and then quickly add them to Learn Anything afterwards.
+- Maybe have a page with 'Top contributors'.
+- Add history (a way to look back on the topics you have visited before).
