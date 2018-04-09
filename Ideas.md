@@ -32,8 +32,8 @@ Ranking:
 ## User actions
   - explore
   - learn
-  - add resources (edit/delete)  ---> only within a certain timeframe
-  - add topics (edit/delete)  ----|
+  - add resources (edit/delete)  --> only within a certain time-frame
+  - add topics (edit/delete)  --> only within a certain time-frame
   - bookmark resources
   - follow topics
   - (F) add dependencies to topics
