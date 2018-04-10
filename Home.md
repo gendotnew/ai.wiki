@@ -1,10 +1,8 @@
-Welcome to [Learn Anything](https://learn-anything.xyz/) wiki.
-
-If you haven't yet done it, you can [explore the website](https://learn-anything.xyz). 
-
-We also have a [Discord server](https://discord.gg/KKYdWjt) where you can ask questions and help with development of the website.
+Welcome to [Learn Anything](https://learn-anything.xyz/) wiki. 
 
 On the right, you will find different sections of the wiki. Please feel free to explore and see what you find interesting. We often abbreviate `Learn Anything` to `LA`. 
+
+We also have a [Discord server](https://discord.gg/KKYdWjt) where you can ask questions and help with development of the website.
 
 ## More links
 - [Curated Lists](https://github.com/learn-anything/curated-lists#readme) - Different curated lists you can explore and contribute to.
