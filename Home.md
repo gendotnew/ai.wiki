@@ -8,6 +8,7 @@ On the right, you will find different sections of the wiki. Please feel free to 
 
 Here is a brief summary of highlights from the wiki:
 - [White Paper](https://github.com/learn-anything/learn-anything/wiki/White-Paper) - Goes over the project and its mission in depth.
+- [Ideas](https://github.com/learn-anything/learn-anything/wiki/Ideas) - Ideas that we hope to implement soon in LA.
 - [Our Roadmap](https://github.com/learn-anything/learn-anything/wiki/Roadmap) - Things and features we want to add and improve in the coming time.
 
 ## More links
