@@ -4,7 +4,7 @@ On the right, you will find different sections of the wiki. Please feel free to 
 
 We also have a [Discord server](https://discord.gg/KKYdWjt) where you can ask questions and help with development of the website.
 
-## More links
+## Links
 - [Curated Lists](https://github.com/learn-anything/curated-lists#readme) - Different curated lists you can explore and contribute to.
 - [Discord](https://discord.gg/KKYdWjt) - Place to ask questions and discuss development of Learn Anything.
 - [API](http://docs.learn-anything.xyz) - All the public API endpoints we provide.
