@@ -2,13 +2,12 @@ Welcome to [Learn Anything](https://learn-anything.xyz/) wiki.
 
 On the right, you will find different sections of the wiki. Please feel free to explore and see what you find interesting. We often abbreviate `Learn Anything` to `LA`. 
 
-We also have a [Telegram group](https://t.me/learnanything) where you can ask questions and help with development of the website.
-
 ## Links
-- [Curated Lists](https://github.com/learn-anything/curated-lists#readme) - Different curated lists you can explore and contribute to.
 - [Telegram](https://t.me/learnanything) - Place to ask questions and discuss development of Learn Anything.
+- [Curated Lists](https://github.com/learn-anything/curated-lists#readme) - Different curated lists you can explore and contribute to.
 - [API](http://docs.learn-anything.xyz) - All the public API endpoints we provide.
 - [Blog](https://medium.com/learn-anything) - Sharing our experiences and lessons learned bulding this project.
+- [Spectrum Community](http://spectrum.chat/learn-anything) - Open community where anyone can ask questions and start new discussions.
 
 Help of any kind is appreciated.
 
