@@ -6,7 +6,7 @@ We also have a [Discord server](https://discord.gg/KKYdWjt) where you can ask qu
 
 ## Links
 - [Curated Lists](https://github.com/learn-anything/curated-lists#readme) - Different curated lists you can explore and contribute to.
-- [Discord](https://discord.gg/KKYdWjt) - Place to ask questions and discuss development of Learn Anything.
+- [Telegram](https://t.me/learnanything) - Place to ask questions and discuss development of Learn Anything.
 - [API](http://docs.learn-anything.xyz) - All the public API endpoints we provide.
 - [Blog](https://medium.com/learn-anything) - Sharing our experiences and lessons learned bulding this project.
 
